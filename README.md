@@ -27,18 +27,6 @@ ROSA cleanup commands.
 
 Run any script with `--help` for its options.
 
-### Renamed scripts
-
-Earlier versions of this runbook used personal names. Use these names now:
-
-| Old name | New name |
-|---|---|
-| `create-vsok-oce.sh` | `create-oce.sh` |
-| `create-vsok-agent.sh` | `create-agent.sh` |
-| `create-vsok-enmaas-agent.sh` | `create-enmaas-agent.sh` |
-| `enable-vsok-browser-chat.sh` | `enable-browser-chat.sh` |
-| `reset-vsok-oce.sh` | `reset-oce.sh` |
-
 ---
 
 ## 2. One-time setup
