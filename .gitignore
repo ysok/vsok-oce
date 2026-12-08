@@ -1,0 +1,11 @@
+# Private per-user configuration and generated state
+config.env
+secrets.env
+cluster.env
+oce.env
+oce.env.backup-*
+*.log
+*.tar.gz
+
+# macOS metadata
+.DS_Store
